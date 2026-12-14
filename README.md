@@ -32,3 +32,18 @@ Every plan is confirmed with a written quote only, so you see exactly what your 
 ## About this guide
 
 Published by Casablanca Guided Tours for travelers planning a Hassan II Mosque guided visit in 2027 as part of a Casablanca layover tour, cruise shore excursion, CMN airport transfer or private driver day.
+
+
+## More Casablanca guides
+
+**Book this visit:** [Hassan II Mosque guided visit with Casablanca Guided Tours](https://www.casablancaguidedtours.com/tours/hassan-ii-mosque-guided-visit)
+
+More guides from Casablanca Guided Tours:
+
+- [Casablanca layover tour guide](https://casablancaguidedtours.github.io/casablanca-layover-tour-guide/)
+- [Casablanca shore excursions guide](https://casablancaguidedtours.github.io/casablanca-shore-excursion-guide/)
+- [Casablanca shore excursion planner](https://casablancaguidedtours.github.io/casablanca-shore-excursion-planner/)
+- [Casablanca airport transfer guide](https://casablancaguidedtours.github.io/casablanca-airport-transfer-guide/)
+- [Private driver guide for Casablanca](https://casablancaguidedtours.github.io/casablanca-private-driver-guide/)
+- [Casablanca family tour guide](https://casablancaguidedtours.github.io/casablanca-family-tour-guide/)
+- [Casablanca honeymoon tour guide](https://casablancaguidedtours.github.io/casablanca-honeymoon-tour-guide/)
